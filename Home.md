@@ -17,6 +17,6 @@ The software used to regulate the charging is explained here
 The results of my work can be found here
 Look on my Works, ye Mighty, and despair!
 
-# [Conclusion and Future Work](insertlinkhere)
+# [Conclusion and Future Work](Concluding-Thoughts-And-Final-Work)
 
 My thoughts on this project as I close out can go here
