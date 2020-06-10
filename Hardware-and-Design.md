@@ -1,1 +1,12 @@
-Insert Hardware and Design Notes Here
+# Design
+
+
+
+### Block Diagram
+
+# Reasoning
+
+# Schematic
+
+
+
