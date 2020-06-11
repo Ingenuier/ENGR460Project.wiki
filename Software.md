@@ -1,1 +1,5 @@
-yeet
+For reference the code can be found [here](https://github.com/Ingenuier/ENGR460Project/blob/master/Arduino_Controlled_Battery_Charger_Code.ino)
+
+As it stands now, the software only works for a known set of parameters, such as the battery capacity, cutoff voltage, and maximum temperature tolerances. Once these parameters are determined and entered, the Arduino then checks several things. It records the battery voltage and compares the target and measured current to determine the error of the battery current, and also checks the current temperature coming from the temperature sensor placed on the battery. if that output error is large enough it will limit the output being sent to the battery to prevent overcharging, and if the battery is full, it will simply shut off. Lastly, as a safety feature, if the battery gets too hot or if the circuit charges for too long, the system will automatically shut off.
+
+In its current configuration the software is set to charge AA batteries, but is not limited to AA batteries.
