@@ -4,7 +4,12 @@ The design of my solar charger consists of three major sections: the voltage reg
 
 ### Block Diagram
 ![The Basic Working Block Diagram](https://github.com/Ingenuier/ENGR460Project/blob/master/Solar%20Charger.png)
-### Reasoning
+### Primary Components
+* 12+V Solar Panel
+* LM338 Adjustable Voltage Regulator
+* Arduino UNO R3
+* TMP36 Temperature Sensor
+* IRF510 MOSFET
 
 ## Schematic
 ![The KiCAD Schematic](https://github.com/Ingenuier/ENGR460Project/blob/master/SolarSchematic.png)
