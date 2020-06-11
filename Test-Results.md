@@ -1,1 +1,4 @@
-put test results here
+In the assembly and testing of the schematic, a few errors with the design of the PCB were noticed, first and foremost a capacitor was incorrectly placed in series with the input of the solar panel, which would block any power coming in from the Solar panel. the second issue arose when attempting to solder together the PCB, the syringes available to me in the lab had all been filled with solder paste that had dried out and were impossible to clean which set me back tremendously. The final issue that broke the camel's back was when the IRF510PBF IC broke during the first stage of testing, making further tests with the charging circuit impossible. Lastly, another small problem found with the schematic was when I realized that I placed the temperature sensor far from where the battery would go, making using it for its battery regulating purpose impossible. A summary of these issues can be found from the slide below.
+
+
+![Taken from the Presentation](https://github.com/Ingenuier/ENGR460Project/blob/master/testing.png)
